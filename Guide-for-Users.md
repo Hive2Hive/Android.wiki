@@ -8,4 +8,4 @@ You have the choice of three modes which differ mainly in their energy consumpti
 * **Full Peer**: This more does only work if you are in the same LAN as **all** other peers. It's for example optimal for corporate networks which are only available if you are connected to the corporate Wifi.
 
 ## Bootstrap Address and Port
-In order to join an existing network, you need to know one reachable peer. A reachable peer has a public IP address or domain name (or a private IP if you're using the **Full Peer mode**).
+In order to join an existing network, you need to know one reachable peer. A reachable peer has a public IP address or domain name (or a private IP if you're using the **Full Peer mode**). You can also specify the port the known peer is operating (default is 4622).
