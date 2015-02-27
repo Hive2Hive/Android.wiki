@@ -19,4 +19,14 @@ After successfully connecting to the P2P network, a login screen is provided. He
 * **Password**: The password is the first part of you secret. Make it as strong as possible because too weak passwords could be guessed by evil users / peers.
 * **PIN**: The PIN is the second part of your secret which makes password guessing even harder. It is not restricted to numbers, but should again not be too simple. And please don't re-use the password as the PIN...
 
-If you don't have an account yet, the application will automatically create one for you. If you already have an account, you will be logged in. If a error during the login happens, your (encrypted) account files in the P2P network might be damaged. Currently, it is not possible to restore this content, but the Hive2Hive team works on it. Note also that your password or PIN cannot be restored or reset. If you lose your credentials, your account is lost, too.
+If you don't have an account yet, the application will automatically create one for you. If you already have an account, you will be logged in. If a error during the login happens, your (encrypted) account files in the P2P network might be damaged. Currently, it is not possible to restore this content, but the Hive2Hive team works on it. Note also that your password or PIN cannot be changed, restored or reset. If you lose your credentials, your account is lost, too.
+
+#File Management
+Once you're logged in, you can start synchronizing your files. The following options are provided by the menu:
+* **Refresh**: Fetch the file structure from the P2P network again. If you are not sure about the current state or an error occurred, simply refresh the file view.
+* **Add File**: You can add a file by picking it with any installed file manager. Ensure that you have a file manager installed on your mobile phone, otherwise, you are not able to pick the file to upload. The file you pick is **copied** (not moved) to the Hive2Hive directory on your phone and uploaded from there. File changes are not uploaded automatically, you need to upload the changes manually.
+* **Create Folder**: A popup where you can enter your folder name is shown. If you hit **OK**, the folder is going to be uploaded.
+* **Settings**: see [[Settings|guide-for-users#settings]]
+* **Logout**: Logout from your user account.
+
+#Settings
