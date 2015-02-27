@@ -9,3 +9,14 @@ You have the choice of three modes which differ mainly in their energy consumpti
 
 ## Bootstrap Address and Port
 In order to join an existing network, you need to know one reachable peer. A reachable peer has a public IP address or domain name (or a private IP if you're using the **Full Peer mode**). You can also specify the port the known peer is operating (default is 4622).
+
+## Connect
+Once you hit the **Connect** button, it may take a while to establish a connection. If the connection setup failed, your bootstrap address or port is invalid or the bootstrap server is not running.
+
+#Login
+After successfully connecting to the P2P network, a login screen is provided. Here you can enter your secret credentials:
+* **Username**: The username is your identification. It does not need to be a email address or you real name. Please be aware that special characters could cause problems at other clients.
+* **Password**: The password is the first part of you secret. Make it as strong as possible because too weak passwords could be guessed by evil users / peers.
+* **PIN**: The PIN is the second part of your secret which makes password guessing even harder. It is not restricted to numbers, but should again not be too simple. And please don't re-use the password as the PIN...
+
+If you don't have an account yet, the application will automatically create one for you. If you already have an account, you will be logged in. If a error during the login happens, your (encrypted) account files in the P2P network might be damaged. Currently, it is not possible to restore this content, but the Hive2Hive team works on it. Note also that your password or PIN cannot be restored or reset. If you lose your credentials, your account is lost, too.
