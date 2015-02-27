@@ -27,7 +27,7 @@ Once you're logged in, you can start synchronizing your files. You can navigate 
 * **Add File**: You can add a file by picking it with any installed file manager. Ensure that you have a file manager installed on your mobile phone, otherwise, you are not able to pick the file to upload. The file you pick is **copied** (not moved) to the Hive2Hive directory on your phone and uploaded from there. File changes are not uploaded automatically, you need to upload the changes manually.
 * **Create Folder**: A popup where you can enter your folder name is shown. If you hit **OK**, the folder is going to be uploaded.
 * **Settings**: see [[Settings|guide-for-users#settings]]
-* **Logout**: Logout from your user account.
+* **Logout**: Logout from your user account. You can also logout by twice hitting the _back_ button.
 
 By long pressing your files / folders, you find options for sharing, deleting, downloading or uploading in the context menu.
 
