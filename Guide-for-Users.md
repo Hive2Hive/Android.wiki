@@ -1,4 +1,5 @@
 # Connect to the Network
+[[http://hive2hive.com/other_content/Android/Connect.png|align=center|frame|alt=Connect|width=300px]]
 When you open the app, you first need to connect to the P2P network. Once you are connected, your mobile phone will be one peer in the overlay network. If the connection details are not already configured, hit the **Show advanced settings** button just below the **Connect** button.
 
 ## Mode
