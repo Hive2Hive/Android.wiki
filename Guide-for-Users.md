@@ -30,3 +30,6 @@ Once you're logged in, you can start synchronizing your files. The following opt
 * **Logout**: Logout from your user account.
 
 #Settings
+The settings are split up into two sections: In the **Networking** section, you can configure the port that the peer on the mobile phone is running. If another application might bind to the same port, you can re-configure it here to prevent conflicts. Further, the **poll update interval** can be lowered or increased. This only affects if you use the Google Cloud Messaging mode. The lower you set it, the higher the reliability that other clients can contact your client about file updates, etc. On the other side, A too short interval increases your battery consumption. Since polling is only used as a fallback if Google Cloud Messaging does not work, an interval of 2 minutes should suffice.
+
+In the **About** section, you see the currently installed app version and the version of the underlying Hive2Hive library. You can also give feedback or ask questions by hitting the **Contact** entry.
