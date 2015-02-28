@@ -1,1 +1,3 @@
 You need help in using or setting up your Hive2Hive Android App? Here you might find some answers. This help section is basically split into two parts: The first part provides help for end-users that like to use the Android application itself. The other part is for system administrators that like to set up their own P2P network which then can be used for the Hive2Hive Android application.
+* [[Guide for App Users|guide-for-app-users]]
+* [[Guide for System Admins|guide-for-system-admins]]
