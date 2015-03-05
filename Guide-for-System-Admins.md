@@ -11,7 +11,7 @@ Although Hive2Hive is a fully decentralized system, the client applications need
 Download the executables or the source code for the stable peers in the [release section](https://github.com/Hive2Hive/Android/releases). Ensure that it uses the same Hive2Hive version as your installed app (you can see that in the settings).
 
 ## 2. Configure
-The executable starts multiple peers, whereas the first peer serves as the bootstrap peer. Go into the <code>deployment-multiple.conf</code> file to configure it.
+The executable starts multiple peers, whereas the first peer serves as the bootstrap peer. Go into the <code>deployment.conf</code> file to configure it.
 - A minimum of 5 stable peers is recommended due to the replication.
 - Set the domain name or public IP address where the peers will be available (i.e. your external IP address)
 - In order to serve Android mobile phones with <strong>GCM Push mode</strong>, you need to provide a Google Cloud Messaging API key. If you don't have one, obtain it a the [Google Developer Console](https://console.developers.google.com/) by creating a new project and enabling the GCM service. Keep the API key private while publishing the **sender ID** (same as the project number) because it is required in the app.
