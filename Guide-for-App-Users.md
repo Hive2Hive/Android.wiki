@@ -3,7 +3,7 @@ When you open the app, you first need to connect to the P2P network. Once you ar
 
 ## Mode
 You have the choice of three modes which differ mainly in their energy consumption. The optimal mode should already be selected. Here are the details about the modes:
-* **Google Cloud Messaging**: When being connected to the cellular network (3G, LTE, etc.), this is the best option. Actions might take slightly longer, but the energy and data consumption are at the minimum. To use this mode, you need to provide the GCM sender ID. It should be provided by your system admins.
+* **Google Cloud Messaging**: When being connected to the cellular network (3G, LTE, etc.), this is the best option. Actions might take slightly longer, but the energy and data consumption are at the minimum. To use this mode, you need to set the GCM sender ID. It should be provided by your system admins.
 * **Open TCP**: If you are connected to a Wifi, the Open TCP mode provides you fast network interaction without much additional energy consumption. In this mode, your mobile phone will also be used to store (encrypted) data from other users or to keep replicated content in order to provide the maximum reliability for all users.
 * **Full Peer**: This mode does only work if you are in the same LAN as **all** other peers in the P2P network. It's for example applicable in corporate networks which are only available if the mobile phone is connected to the corporate Wifi.
 
