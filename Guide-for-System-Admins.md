@@ -14,7 +14,7 @@ Download the executables or the source code for the stable peers in the [release
 The executable starts multiple peers, whereas the first peer serves as the bootstrap peer. Go into the <code>deployment-multiple.conf</code> file to configure it.
 - A minimum of 5 stable peers is recommended due to the replication.
 - Set the domain name or public IP address where the peers will be available (i.e. your external IP address)
-- In order to serve Android mobile phones with <strong>GCM Push mode</strong>, you need to provide a Google Cloud Messaging API key. If you don't have one, obtain it a the [Google Developer Console](https://console.developers.google.com/) by creating a new project and enabling the GCM service. Keep the API key private while publishing the <strong>sender ID</strong> because it is required in the app.
+- In order to serve Android mobile phones with <strong>GCM Push mode</strong>, you need to provide a Google Cloud Messaging API key. If you don't have one, obtain it a the [Google Developer Console](https://console.developers.google.com/) by creating a new project and enabling the GCM service. Keep the API key private while publishing the **sender ID** (same as the project number) because it is required in the app.
 
 ## 3. NAT traversal
 Set up port forwarding or another NAT traversal technique such that your stable peers become public. This is required that clients can bootstrap to them and possibly use them as relay peers.
